@@ -1,12 +1,98 @@
-<!DOCTYPE html>
-<html lang="">
-  <head>
-    <meta charset="utf-8">
-    <title></title>
-  </head>
-  <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
-  </body>
-</html>
+/* 1. Reset General */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-color;
+}
+
+
+/* 2. Estilos del Cuerpo */
+
+body {
+  font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color:darkslategray;
+  color:darkgray;
+}
+
+header {
+  background-color:lightgreen;
+  color:rgb(22, 39, 39);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+
+/* 3. Estilos de la Navegación */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a{
+  color:rgb(53, 89, 90);
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color:azure;
+  color:rgb(20, 34, 48);
+}
+
+
+/* 4. Sección Hero (Inicio) */
+#inicio {
+  background-color: rgb(64, 196, 145);
+  text-align: center;
+  padding: 80px 20px;
+  margin: 40px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#inicio h2 {
+  color:rgb(1, 24, 44);
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+#inicio p {
+  font-size: 1.2rem;
+  color:black;
+  margin-bottom: 40px;
+}
+
+
+/* 5. Boton CTA */
+
+#inicio button {
+  background-color:rgb(88, 71, 119);
+  color:rgba(245, 245, 220, 0.836);
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#inicio button:hover {
+  background-color: rgb(65, 53, 88);
+  transform: scale(1.05);
+  color:rgb(255, 255, 255);
+}   
