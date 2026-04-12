@@ -1,5 +1,4 @@
 /* 1. Reset General */
-
 *{
   margin: 0;
   padding: 0;
@@ -8,7 +7,6 @@
 
 
 /* 2. Estilos del Cuerpo */
-
 body {
   font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
@@ -30,7 +28,6 @@ header h1 {
 
 
 /* 3. Estilos de la Navegación */
-
 nav ul {
   list-style: none;
   display: flex;
@@ -78,7 +75,6 @@ nav a:hover {
 
 
 /* 5. Boton CTA */
-
 #inicio button {
   background-color:rgb(88, 71, 119);
   color:rgba(245, 245, 220, 0.836);
@@ -95,4 +91,78 @@ nav a:hover {
   background-color: rgb(65, 53, 88);
   transform: scale(1.05);
   color:rgb(255, 255, 255);
-}   
+}
+
+
+/*--* Formulario de Registro *--*/
+
+/* 1. Estilo de Formulario */
+#registro-form {
+  background-color:rgb(88, 71, 119);
+  padding: 50px;
+  margin: 40px auto;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#registro-form h2 {
+  color:rgb(45, 218, 175);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#registro-form p {
+  text-align: center;
+  color:lightskyblue;
+  margin-bottom: 30px;
+}
+
+
+/* 2. campos Formulario */
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color:black;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #7a7a7a;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color:black;
+  outline: none;
+}
+
+
+/* Boton formulario */
+.btn-enviar {
+  width: 100%;
+  background-color: rgb(137, 103, 201);
+  color:white;
+  border: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.btn-enviar:hover {
+  background-color:rgb(164, 117, 250);
+} 
